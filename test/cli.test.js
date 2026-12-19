@@ -114,13 +114,13 @@ test("CLI creates a plugin whose name contains a dot", async (t) => {
   );
   assert.match(
     await readFile(path.join(projectPath, "build.gradle"), "utf8"),
-    /plugin:2\.27\.0[\s\S]*version = '2\.27'/,
+    /plugin:2\.28\.0[\s\S]*version = '2\.28'/,
   );
   assert.match(
     await readFile(
       path.join(projectPath, "src/main/resources/plugin.yaml"),
       "utf8",
     ),
-    /requires: ">=2\.27\.0"/,
+    /requires: ">=2\.28\.0"/,
   );
 });
