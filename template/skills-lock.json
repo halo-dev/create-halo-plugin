@@ -1,11 +1,12 @@
 {
-  "version": 1,
   "skills": {
     "halo-plugin-dev": {
-      "source": "halo-dev/dev-skills",
-      "sourceType": "github",
+      "commit": "9b6f4265a02d8d9d6d477b79652c5bd3c9f5e42c",
+      "computedHash": "e1906a6341e2ed85c63daff24ff4d6e129fa1c2f4fca106701d96d66870d163f",
       "skillPath": "skills/halo-plugin-dev/SKILL.md",
-      "computedHash": "cd83616e00abce22d2f744adfbfc8e16060e1119c3e82ff119571ec9da2ba3eb"
+      "source": "halo-dev/dev-skills",
+      "sourceType": "github"
     }
-  }
+  },
+  "version": 2
 }
