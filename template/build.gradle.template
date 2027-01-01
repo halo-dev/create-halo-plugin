@@ -2,7 +2,7 @@ plugins {
     id 'java'
     id "com.diffplug.spotless" version "8.10.2"
     id "io.freefair.lombok" version "9.2.0"
-    id "run.halo.plugin.devtools" version "0.9.0"
+    id "run.halo.plugin.devtools" version "0.9.1"
 }
 
 group '{{packageName}}'
